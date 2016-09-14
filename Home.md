@@ -6,5 +6,5 @@ Note that this API is still undergoing major development and many things are sub
 
 ### [Methods](Methods)
 * Anime
- * [Get all entries]()
- * [Get single entry]()
+ * [Get all entries](Methods#get-all-entries)
+ * [Get single entry](Methods#get-single-entry)
