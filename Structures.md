@@ -3,8 +3,8 @@ This document lists the objects returned from the [API Methods](Methods).
 ### Overview
 
 - [Anime Object](#anime-object)
-- [Episode Object](#episode-object)
 - [Slug Object](#slug-object)
+- [Episode Object](#episode-object)
 
 ## Anime Object
 
