@@ -35,4 +35,4 @@ GET /anime/<slug>
 
 #### Response
 - **code:** `200 OK` if anime is found otherwise `404 NOT FOUND`
-- **body:** list of [anime object](Structures#anime-object) containing [slug object](Structures#slug-object) and [episode object](Structures#episode-object)
+- **body:** a [anime object](Structures#anime-object) containing [slug object](Structures#slug-object) and [episode object](Structures#episode-object)
